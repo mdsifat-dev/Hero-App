@@ -1,0 +1,542 @@
+[
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/174/174872.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 1,
+    "description": "Watch, upload, and share videos globally on the most popular video-sharing platform.",
+    "size": 125,
+    "reviews": 154000000,
+    "ratingAvg": 4.6,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 2500000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 11000000 },
+      { "name": "4 star", "count": 34000000 },
+      { "name": "5 star", "count": 102000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2111/2111463.png",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 2,
+    "description": "A social media app for sharing photos, videos, and stories with your network.",
+    "size": 90,
+    "reviews": 145000000,
+    "ratingAvg": 4.4,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 3100000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "3 star", "count": 9500000 },
+      { "name": "4 star", "count": 31000000 },
+      { "name": "5 star", "count": 97000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/1384/1384060.png",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 3,
+    "description": "Stream music and podcasts from millions of artists and creators around the world.",
+    "size": 60,
+    "reviews": 28000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 1100000 },
+      { "name": "3 star", "count": 2800000 },
+      { "name": "4 star", "count": 7600000 },
+      { "name": "5 star", "count": 17500000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/174/174857.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 4,
+    "description": "Connect with friends, share updates, photos, and videos on the largest social network.",
+    "size": 85,
+    "reviews": 124000000,
+    "ratingAvg": 4.1,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 7000000 },
+      { "name": "3 star", "count": 13000000 },
+      { "name": "4 star", "count": 29000000 },
+      { "name": "5 star", "count": 69000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/5968/5968841.png",
+    "title": "Twitter (X)",
+    "companyName": "X Corp.",
+    "id": 5,
+    "description": "The platform for real-time news, trending discussions, and social updates.",
+    "size": 70,
+    "reviews": 18000000,
+    "ratingAvg": 4.2,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 900000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 4600000 },
+      { "name": "5 star", "count": 8800000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732221.png",
+    "title": "Microsoft Word",
+    "companyName": "Microsoft Corporation",
+    "id": 6,
+    "description": "Create, edit, and share professional documents with the Microsoft Word app.",
+    "size": 95,
+    "reviews": 8700000,
+    "ratingAvg": 4.6,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 350000 },
+      { "name": "3 star", "count": 850000 },
+      { "name": "4 star", "count": 1900000 },
+      { "name": "5 star", "count": 5500000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/174/174855.png",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corporation",
+    "id": 7,
+    "description": "Connect with professionals, grow your career, and discover job opportunities.",
+    "size": 70,
+    "reviews": 6800000,
+    "ratingAvg": 4.3,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 240000 },
+      { "name": "3 star", "count": 620000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 3990000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732228.png",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 8,
+    "description": "Free messaging and calling app with end-to-end encryption and media sharing.",
+    "size": 80,
+    "reviews": 175000000,
+    "ratingAvg": 4.7,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 2000000 },
+      { "name": "2 star", "count": 3100000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "4 star", "count": 29000000 },
+      { "name": "5 star", "count": 132000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888859.png",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 9,
+    "description": "Stream movies, TV shows, and documentaries on the world’s leading streaming platform.",
+    "size": 60,
+    "reviews": 16000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1300000 },
+      { "name": "4 star", "count": 3600000 },
+      { "name": "5 star", "count": 10200000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732190.png",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 10,
+    "description": "Secure, organized, and efficient email service by Google.",
+    "size": 90,
+    "reviews": 125000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 2400000 },
+      { "name": "2 star", "count": 3700000 },
+      { "name": "3 star", "count": 9000000 },
+      { "name": "4 star", "count": 32000000 },
+      { "name": "5 star", "count": 78500000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/300/300221.png",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 11,
+    "description": "Navigate, explore, and discover new places with accurate maps and real-time traffic updates.",
+    "size": 85,
+    "reviews": 165000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 2800000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 8700000 },
+      { "name": "4 star", "count": 31000000 },
+      { "name": "5 star", "count": 120000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/3046/3046120.png",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 12,
+    "description": "Create, watch, and share short-form videos on one of the fastest-growing social platforms.",
+    "size": 100,
+    "reviews": 125000000,
+    "ratingAvg": 4.4,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 27000000 },
+      { "name": "5 star", "count": 82000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/2111/2111646.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 13,
+    "description": "Fast and secure messaging app with cloud-based sync and privacy-focused design.",
+    "size": 65,
+    "reviews": 12000000,
+    "ratingAvg": 4.6,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 700000 },
+      { "name": "4 star", "count": 2300000 },
+      { "name": "5 star", "count": 8500000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/906/906361.png",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications, Inc.",
+    "id": 14,
+    "description": "Video conferencing app for meetings, webinars, and collaboration anywhere.",
+    "size": 70,
+    "reviews": 11500000,
+    "ratingAvg": 4.3,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 500000 },
+      { "name": "3 star", "count": 1100000 },
+      { "name": "4 star", "count": 2800000 },
+      { "name": "5 star", "count": 6600000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/3670/3670226.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 15,
+    "description": "Share moments instantly with friends using photos and short videos that disappear.",
+    "size": 80,
+    "reviews": 32000000,
+    "ratingAvg": 4.2,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 1200000 },
+      { "name": "3 star", "count": 2700000 },
+      { "name": "4 star", "count": 5200000 },
+      { "name": "5 star", "count": 21300000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888839.png",
+    "title": "Reddit",
+    "companyName": "Reddit Inc.",
+    "id": 16,
+    "description": "A network of communities where people can dive into their interests and passions.",
+    "size": 75,
+    "reviews": 8600000,
+    "ratingAvg": 4.5,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 190000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1700000 },
+      { "name": "5 star", "count": 5860000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888853.png",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 17,
+    "description": "Discover inspiration for home design, recipes, fashion, and more through pins and boards.",
+    "size": 65,
+    "reviews": 14000000,
+    "ratingAvg": 4.6,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 450000 },
+      { "name": "3 star", "count": 850000 },
+      { "name": "4 star", "count": 2600000 },
+      { "name": "5 star", "count": 9800000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732221.png",
+    "title": "Microsoft Excel",
+    "companyName": "Microsoft Corporation",
+    "id": 18,
+    "description": "Manage data, create charts, and analyze spreadsheets with Excel on mobile.",
+    "size": 100,
+    "reviews": 8000000,
+    "ratingAvg": 4.5,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 350000 },
+      { "name": "3 star", "count": 900000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 4750000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732200.png",
+    "title": "Google Drive",
+    "companyName": "Google LLC",
+    "id": 19,
+    "description": "Store, share, and access your files securely from any device.",
+    "size": 85,
+    "reviews": 120000000,
+    "ratingAvg": 4.6,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 2200000 },
+      { "name": "2 star", "count": 3400000 },
+      { "name": "3 star", "count": 6000000 },
+      { "name": "4 star", "count": 27000000 },
+      { "name": "5 star", "count": 82000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732224.png",
+    "title": "Google Chrome",
+    "companyName": "Google LLC",
+    "id": 20,
+    "description": "Fast, secure, and easy-to-use browser to explore the web efficiently.",
+    "size": 130,
+    "reviews": 168000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 4200000 },
+      { "name": "3 star", "count": 9200000 },
+      { "name": "4 star", "count": 27000000 },
+      { "name": "5 star", "count": 124000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 21,
+    "description": "Shop online for millions of products and enjoy fast delivery worldwide.",
+    "size": 110,
+    "reviews": 48000000,
+    "ratingAvg": 4.5,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 3700000 },
+      { "name": "4 star", "count": 10200000 },
+      { "name": "5 star", "count": 31100000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/281/281769.png",
+    "title": "Google Photos",
+    "companyName": "Google LLC",
+    "id": 22,
+    "description": "Organize, back up, and share your photos and videos automatically.",
+    "size": 90,
+    "reviews": 105000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 2100000 },
+      { "name": "2 star", "count": 3200000 },
+      { "name": "3 star", "count": 7100000 },
+      { "name": "4 star", "count": 26000000 },
+      { "name": "5 star", "count": 83000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888848.png",
+    "title": "Discord",
+    "companyName": "Discord Inc.",
+    "id": 23,
+    "description": "Voice, video, and text chat for communities, gaming, and collaboration.",
+    "size": 85,
+    "reviews": 17000000,
+    "ratingAvg": 4.5,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 450000 },
+      { "name": "3 star", "count": 950000 },
+      { "name": "4 star", "count": 2700000 },
+      { "name": "5 star", "count": 12400000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732173.png",
+    "title": "Google Play Store",
+    "companyName": "Google LLC",
+    "id": 24,
+    "description": "The official app store for Android — download apps, games, and media safely.",
+    "size": 95,
+    "reviews": 185000000,
+    "ratingAvg": 4.6,
+    "downloads": "10B+",
+    "ratings": [
+      { "name": "1 star", "count": 3100000 },
+      { "name": "2 star", "count": 4000000 },
+      { "name": "3 star", "count": 9200000 },
+      { "name": "4 star", "count": 31000000 },
+      { "name": "5 star", "count": 138000000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888857.png",
+    "title": "Duolingo",
+    "companyName": "Duolingo, Inc.",
+    "id": 25,
+    "description": "Learn languages for free with gamified lessons that make studying fun and easy.",
+    "size": 70,
+    "reviews": 12000000,
+    "ratingAvg": 4.7,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 190000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 620000 },
+      { "name": "4 star", "count": 2100000 },
+      { "name": "5 star", "count": 8900000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888865.png",
+    "title": "Canva",
+    "companyName": "Canva Pty Ltd",
+    "id": 26,
+    "description": "Design stunning graphics, presentations, and social media posts easily.",
+    "size": 85,
+    "reviews": 16000000,
+    "ratingAvg": 4.8,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 12500000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+    "title": "Amazon Prime Video",
+    "companyName": "Amazon Mobile LLC",
+    "id": 27,
+    "description": "Stream movies, shows, and Amazon Originals with your Prime subscription.",
+    "size": 95,
+    "reviews": 11000000,
+    "ratingAvg": 4.5,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 400000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2400000 },
+      { "name": "5 star", "count": 8300000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888846.png",
+    "title": "CapCut",
+    "companyName": "Bytedance Pte. Ltd.",
+    "id": 28,
+    "description": "Edit videos professionally with transitions, effects, and music for free.",
+    "size": 120,
+    "reviews": 21000000,
+    "ratingAvg": 4.6,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 3600000 },
+      { "name": "5 star", "count": 15200000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888874.png",
+    "title": "Adobe Photoshop Express",
+    "companyName": "Adobe",
+    "id": 29,
+    "description": "Edit photos quickly with professional-grade tools and filters on mobile.",
+    "size": 95,
+    "reviews": 8000000,
+    "ratingAvg": 4.5,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 170000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 5180000 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888837.png",
+    "title": "Dropbox",
+    "companyName": "Dropbox, Inc.",
+    "id": 30,
+    "description": "Cloud storage for file syncing, sharing, and secure collaboration.",
+    "size": 75,
+    "reviews": 7200000,
+    "ratingAvg": 4.4,
+    "downloads": "500M+",
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 220000 },
+      { "name": "3 star", "count": 570000 },
+      { "name": "4 star", "count": 1600000 },
+      { "name": "5 star", "count": 4660000 }
+    ]
+  }
+]

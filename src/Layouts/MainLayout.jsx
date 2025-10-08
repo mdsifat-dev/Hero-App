@@ -1,0 +1,18 @@
+import React from "react";
+import Navbar from "../Components/Navbar";
+import { Outlet } from "react-router";
+import Footer from "../Components/Footer";
+
+const MainLayout = () => {
+  return (
+    <div>
+      <Navbar />
+      <div className="min-h-[77vh] bg-[#f5f5f5]">
+        <Outlet />
+      </div>
+      <Footer />
+    </div>
+  );
+};
+
+export default MainLayout;
