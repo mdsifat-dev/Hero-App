@@ -9,7 +9,7 @@ const RatingChart = ({ detailsAppData }) => {
   console.log(reversRatingData);
   return (
     <div className=" w-full md:w-[600px] h-[600px]">
-      <ResponsiveContainer width="100%" height="100%">
+      <ResponsiveContainer width="100%" height="100%" layout="vertical">
         <BarChart data={reversRatingData}>
           <XAxis dataKey="name"></XAxis>
           <YAxis></YAxis>
