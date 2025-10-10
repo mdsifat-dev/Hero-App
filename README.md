@@ -1,16 +1,49 @@
-# React + Vite
+### Hero App – Modern React Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and interactive React web app built with Vite for lightning-fast performance and smooth user experience.
 
-Currently, two official plugins are available:
+#### 🚀 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project is developed using React.js with Vite, focusing on creating a modern, fast, and dynamic user interface. It integrates client-side routing, interactive charts, and real-time toast notifications to enhance user engagement and usability.
 
-## React Compiler
+#### 🧩 Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- HTML5 – Semantic structure and layout
+- CSS3 – Styling and design
+- React.js – Component-based UI framework
+- React Router DOM – Client-side navigation
+- Tailwind CSS – Utility-first responsive styling
+- DaisyUI – Ready-to-use Tailwind UI components
+- Recharts – Data visualization and charts
+- React Toastify – Notifications and alerts
+- Vite – Next-generation frontend build tool
 
-## Expanding the ESLint configuration
+#### ⚙️ How to Run the Project
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository
+Open the project folder in your terminal
+Install dependencies:
+
+```javascript
+npm install
+```
+
+Run the development server:
+
+```javascript
+npm run dev
+```
+
+Open the local server URL displayed in your terminal
+
+#### 🌐 Deployment
+
+You can easily deploy this project using:
+
+- [Netlify](https://www.netlify.com/)
+- [Vercel](https://vercel.com/)
+- [Surge](https://surge.sh/)
+
+## 👨‍💻 Author
+
+Developed by: [Muhammad Sifat](https://github.com/mdsifat-dev)
