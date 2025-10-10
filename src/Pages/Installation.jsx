@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from "react";
 import InstallationCard from "../Components/InstallationCard";
 
+import { toast, ToastContainer } from "react-toastify";
+
 const Installation = () => {
   const [loading, setLoading] = useState(true);
 
@@ -35,6 +37,8 @@ const Installation = () => {
     setInstalledApp((app) => app.filter((data) => data.id !== id));
 
     localStorage.setItem("installedApps", JSON.stringify(filteredApp));
+
+    toast.success(`✅ App Uninstalled`);
   };
 
   if (loading) {
@@ -75,6 +79,7 @@ const Installation = () => {
           </select>
         </label>
       </div>
+      <ToastContainer />
 
       <div className="py-10">
         {handleSorted.map((istalldata) => (

@@ -89,7 +89,7 @@ const AppDetails = () => {
 
     localStorage.setItem("installedApps", JSON.stringify(updateAppData));
 
-    toast(`✅ ${title} App Installed Successfully!`);
+    toast.success(`✅ ${title} App Installed Successfully!`);
 
     setInstalledApp(true);
   };
@@ -153,7 +153,7 @@ const AppDetails = () => {
 
       {/* Chart */}
       <div className="mt-10">
-        <h2 className="text-[24px] font-bold mb-4 ">Ratings</h2>
+        <h2 className="text-[24px] font-bold mb-4 text-center">Ratings</h2>
         <div>
           <RatingChart detailsAppData={detailsAppData}></RatingChart>
         </div>
