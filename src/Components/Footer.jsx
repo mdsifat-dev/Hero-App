@@ -5,41 +5,57 @@ import inImg from "../assets/in.png.png";
 import xImg from "../assets/x.png.png";
 const Footer = () => {
   return (
-    <div className="bg-[#001931] px-20 py-10">
-      <div className="flex flex-col md:flex-row justify-between">
-        <div className="flex items-center gap-1">
+    <footer className="bg-[#001931] px-20 py-10">
+      <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-10 mb-10">
+        <div className="flex items-center gap-1 justify-center mb-5 md:mb-0 text-center">
           <a className=" text-xl">
             {" "}
-            <img
-              src={logoImg}
-              alt=""
-              className="max-w-10 max-h-10 cursor-pointer"
-            />{" "}
+            <img src={logoImg} alt="" className="max-w-10 max-h-10" />{" "}
           </a>
-          <p className="text-white cursor-pointer hover:text-yellow-400">
-            HERO.IO
-          </p>
+          <p className="text-white">HERO.IO</p>
         </div>
 
         <div>
-          <h2 className="text-white mb-3">Social Links</h2>
-          <div className="flex items-center gap-2">
-            <a target="_blank" href="https://x.com/?lang=en">
+          <h2 className="text-white mb-3 text-xl">Social Links</h2>
+          <div className="flex flex-col justify-between space-y-4 items-center gap-2">
+            <div className="flex items-center gap-2 flex-start">
               <img src={xImg} alt="" />
-            </a>
-            <a target="_blank" href="https://www.linkedin.com/">
+              <a target="_blank" href="https://x.com/" className="text-white">
+                {" "}
+                Twitter{" "}
+              </a>
+            </div>
+
+            <div className="flex items-center gap-2 flex-start">
               <img src={inImg} alt="" />
-            </a>
-            <a target="_blank" href="https://www.facebook.com/">
+              <a
+                target="_blank"
+                href="https://www.linkedin.com/"
+                className="text-white"
+              >
+                {" "}
+                LinkedIn{" "}
+              </a>
+            </div>
+
+            <div className="flex items-center gap-2 flex-start">
               <img src={fImg} alt="" />
-            </a>
+              <a
+                target="_blank"
+                href="https://www.facebook.com/"
+                className="text-white"
+              >
+                {" "}
+                Facebook{" "}
+              </a>
+            </div>
           </div>
         </div>
       </div>
       <p className="text-white text-center">
         Copyright © 2025 - All right reserved
       </p>
-    </div>
+    </footer>
   );
 };
 

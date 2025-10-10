@@ -2,6 +2,7 @@ import React from "react";
 import { Link, NavLink } from "react-router";
 import logoImg from "../assets/logo.png";
 import githubImg from "../assets/github.png.png";
+import "./Navbar.css";
 const Navbar = () => {
   return (
     <div className="navbar bg-base-100 shadow-sm md:px-20">
@@ -44,12 +45,12 @@ const Navbar = () => {
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1 space-x-4 font-semibold">
+        <ul className="menu menu-horizontal px-1 space-x-6 font-semibold">
           <NavLink className="text-lg" to="/home">
             {" "}
             Home{" "}
           </NavLink>
-          <NavLink className="text-lg " to="/apps">
+          <NavLink className="text-lg" to="/apps">
             {" "}
             Apps{" "}
           </NavLink>
@@ -62,7 +63,7 @@ const Navbar = () => {
       <div className="navbar-end">
         <a
           target="_blank"
-          href="https://github.com/mdsifat-dev"
+          href="https://github.com/mdsifat-dev/Hero-App"
           className="btn text-white  font-semibold bg-gradient-to-r from-[#632EE3] to-[#9F62F2]"
         >
           {" "}

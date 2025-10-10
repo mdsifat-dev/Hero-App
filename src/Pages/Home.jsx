@@ -1,12 +1,25 @@
 import React from "react";
 import Banner from "../Components/Banner";
-import { Link, useLoaderData } from "react-router";
+import { Link } from "react-router";
 import HomeAppCard from "../Components/HomeAppCard";
+import useApps from "../Hook/useApps";
 
 const Home = () => {
-  const appData = useLoaderData();
+  const { appsData, loading, error } = useApps();
 
-  const dataFoHome = appData.slice(0, 8);
+  const dataFoHome = appsData.slice(0, 8);
+
+  if (loading) {
+    return (
+      <div className="flex  justify-center items-center md:pt-16">
+        <div className="flex items-center gap-2">
+          {" "}
+          <span class="loading loading-spinner w-[55px] h-[55px]"></span>{" "}
+          <h2 className="text-6xl font-bold"> Loading... </h2>{" "}
+        </div>
+      </div>
+    );
+  }
   console.log(dataFoHome);
   return (
     <div>
@@ -17,7 +30,7 @@ const Home = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 max-w-[1600px] mx-auto gap-3 pb-10 md:pb-20">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mx-4  md:mx-[80px] gap-6 pb-10 md:pb-20">
         {dataFoHome.map((homeData) => (
           <HomeAppCard key={homeData.id} homeData={homeData} />
         ))}
@@ -26,7 +39,7 @@ const Home = () => {
       <div className="pb-20 flex justify-center">
         <Link
           to="/apps"
-          className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] px-[29px] py-[12px] text-white rounded-md "
+          className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2] px-[29px] py-[12px] text-white rounded-md"
         >
           {" "}
           Show All{" "}

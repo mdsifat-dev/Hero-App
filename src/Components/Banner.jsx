@@ -14,9 +14,13 @@ const Banner = () => {
            Apps
         </h1>
         <p>
-          At HERO.IO , we craft innovative apps designed to make everyday life
-          simpler, smarter, and more exciting. <br /> Our goal is to turn your
-          ideas into digital experiences that truly make an impact.
+          At{" "}
+          <span className=" text-[#8e00ed] font-bold">
+            <a href="">HERO.IO</a>
+          </span>
+          , we craft innovative apps designed to make everyday life simpler,
+          smarter, and more exciting. <br /> Our goal is to turn your ideas into
+          digital experiences that truly make an impact.
         </p>
 
         <div className="flex flex-row gap-5 items-center justify-center my-7">
