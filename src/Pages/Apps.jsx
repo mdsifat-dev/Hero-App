@@ -83,8 +83,7 @@ const Apps = () => {
         <h2 className="text-5xl font-bold">
           {" "}
           {searchingData.length == 0 && searchLoading === false
-            ? ` 
-            No Apps Found`
+            ? `No Apps Found`
             : ""}{" "}
         </h2>
       </div>

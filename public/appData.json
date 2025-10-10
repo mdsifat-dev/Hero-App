@@ -6,15 +6,15 @@
     "id": 1,
     "description": "YouTube is the world’s largest and most popular video-sharing platform, revolutionizing the way people consume, share, and interact with video content. Launched in 2005 and now owned by Google, YouTube allows users to watch, upload, and share videos across virtually every imaginable topic. From educational tutorials and DIY guides to entertainment, music videos, vlogs, and live streams, YouTube has become a global hub for both creators and audiences. Its massive reach spans billions of users, making it an essential platform for anyone looking to engage with a worldwide audience. The platform’s intuitive design allows users to create personal channels, subscribe to favorite creators, and organize content through playlists, watch later lists, and recommendations tailored by advanced algorithms. YouTube’s recommendation engine leverages user behavior, search history, and viewing patterns to deliver content that matches individual interests, keeping users engaged for hours. Its mobile app and web interface provide seamless access, while offline download options and adaptive streaming ensure smooth playback even in low-bandwidth conditions. For content creators, YouTube offers powerful tools including video editing, analytics, monetization options, and community management. The YouTube Partner Program enables creators to earn revenue through ads, memberships, Super Chats, and merchandise, fostering a new generation of influencers and entrepreneurs. Educational institutions, businesses, and independent artists utilize YouTube to reach audiences without traditional distribution barriers, making it a critical tool in modern communication, learning, and marketing strategies. In addition to entertainment and education, YouTube serves as a social platform where users can comment, share, and engage with creators directly. Features like YouTube Shorts, live streaming, and community posts allow for dynamic interaction and rapid content discovery. With billions of videos uploaded and viewed daily, YouTube continues to redefine media consumption, bridging cultures and ideas, and offering unparalleled access to knowledge, entertainment, and creative expression globally.",
     "size": 125,
-    "reviews": 1540000,
+    "reviews": 15400,
     "ratingAvg": 4.6,
     "downloads": "10B+",
     "ratings": [
-      { "name": "1 star", "count": 250000 },
-      { "name": "2 star", "count": 400000 },
-      { "name": "3 star", "count": 1100000 },
-      { "name": "4 star", "count": 3400000 },
-      { "name": "5 star", "count": 10200000 }
+      { "name": "1 star", "count": 2500 },
+      { "name": "2 star", "count": 4000 },
+      { "name": "3 star", "count": 11000 },
+      { "name": "4 star", "count": 34000 },
+      { "name": "5 star", "count": 102000 }
     ]
   },
   {

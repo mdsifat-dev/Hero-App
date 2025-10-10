@@ -24,7 +24,7 @@ const Banner = () => {
         </p>
 
         <div className="flex flex-row gap-5 items-center justify-center my-7">
-          <button className="btn">
+          <button className="btn hover:scale-105 transition-transform">
             {" "}
             <span>
               <img src={playImg} alt="" />
@@ -33,7 +33,7 @@ const Banner = () => {
               Google Play
             </a>
           </button>
-          <button className="btn">
+          <button className="btn hover:scale-105 transition-transform">
             {" "}
             <span>
               <img src={appImg} alt="" />

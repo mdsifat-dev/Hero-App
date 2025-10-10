@@ -45,16 +45,16 @@ const Navbar = () => {
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1 space-x-6 font-semibold">
-          <NavLink className="text-lg" to="/home">
+        <ul className="menu menu-horizontal px-1 space-x-6 font-semibold dropdown-content ">
+          <NavLink className="text-lg hover:text-[#632EE3]" to="/home">
             {" "}
             Home{" "}
           </NavLink>
-          <NavLink className="text-lg" to="/apps">
+          <NavLink className="text-lg hover:text-[#632EE3]" to="/apps">
             {" "}
             Apps{" "}
           </NavLink>
-          <NavLink className="text-lg" to="/installaion">
+          <NavLink className="text-lg hover:text-[#632EE3]" to="/installaion">
             {" "}
             Installation{" "}
           </NavLink>

@@ -118,7 +118,7 @@ const AppDetails = () => {
             </span>
           </p>
 
-          <div className="border-b-2 border-gray-200 my-5 w-full"></div>
+          <div className="border-b-3 border-purple-400 my-5 w-full"></div>
 
           <div className="flex my-10 gap-5 md:gap-16 ">
             <div className="flex flex-col justify-between">
@@ -143,17 +143,17 @@ const AppDetails = () => {
           <button
             disabled={installedApp}
             onClick={handleInstall}
-            className={`px-[20px] py-[14px] rounded-[4px] bg-[#76c70b] text-xl text-white font-bold`}
+            className={`px-[20px] py-[14px] rounded-[4px] bg-[linear-gradient(90deg,#632EE3_0%,#9F62F2_100%)] text-xl text-white font-bold`}
           >
             {" "}
-            {installedApp ? "Installed" : "Install Now"} ({size} MB){" "}
+            {installedApp ? "Installed" : `Install Now (${size} MB)`}{" "}
           </button>
         </div>
       </div>
 
       {/* Chart */}
       <div className="mt-10">
-        <h2 className="text-[24px] font-bold mb-4">Ratings</h2>
+        <h2 className="text-[24px] font-bold mb-4 ">Ratings</h2>
         <div>
           <RatingChart detailsAppData={detailsAppData}></RatingChart>
         </div>

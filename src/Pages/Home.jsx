@@ -30,7 +30,7 @@ const Home = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mx-4  md:mx-[80px] gap-6 pb-10 md:pb-20">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 mx-4  md:mx-[80px] gap-6 pb-10 md:pb-20 ">
         {dataFoHome.map((homeData) => (
           <HomeAppCard key={homeData.id} homeData={homeData} />
         ))}
